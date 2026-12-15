@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #0098CA;
+    color: #ffffff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #64C2D5;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 14px;
+    border-radius: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background-color: #64C2D5;
+    color: #000000;
+}
+
+nav a.active {
+    background-color: #ffffff;
+    color: #0098CA;
+    font-weight: bold;
+}
+
+/* Trang chủ - Hero Background */
+.hero {
+    min-height: calc(100vh - 67px);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../images/am-thuc-nha-trang.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 750px;
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #64C2D5;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #64C2D5;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.features {
+    text-align: left;
+    background-color: rgba(100, 194, 213, 0.15);
+    padding: 20px 25px;
+    border-radius: 8px;
+    border-left: 4px solid #0098CA;
+}
+
+.features h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #64C2D5;
+}
+
+.features ul {
+    padding-left: 20px;
+}
+
+.features li {
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+/* Container chung cho các trang nội dung */
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 32px;
+    color: #0098CA;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+/* Trang Món ngon */
+.food-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.food-card {
+    background-color: #ffffff;
+    width: 460px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #64C2D5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.food-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-info {
+    padding: 18px 20px;
+}
+
+.food-info h2 {
+    font-size: 22px;
+    color: #0098CA;
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    font-size: 15px;
+    color: #111111;
+}
+
+/* Trang Review chi tiết & Trang Đánh giá */
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review-card {
+    background-color: #ffffff;
+    padding: 22px 25px;
+    border-radius: 10px;
+    border: 1px solid #64C2D5;
+    border-left: 5px solid #0098CA;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.review-header h2 {
+    font-size: 21px;
+    color: #0098CA;
+}
+
+.stars {
+    color: #0098CA;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.review-card p {
+    font-size: 15px;
+    color: #111111;
+}
+
+.rating-meta {
+    font-size: 14px;
+    color: #444444;
+    margin-top: 8px;
+}
