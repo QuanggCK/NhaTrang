@@ -55,7 +55,6 @@ nav a.active {
     font-weight: bold;
 }
 
-/* Trang chủ - Hero Background */
 .hero {
     min-height: calc(100vh - 67px);
     background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../images/am-thuc-nha-trang.jpg');
@@ -113,7 +112,24 @@ nav a.active {
     color: #ffffff;
 }
 
-/* Container chung cho các trang nội dung */
+.btn-explore {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background-color: #f5c518;
+    color: #111111;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-explore:hover {
+    background-color: #ffd83b;
+    transform: translateY(-2px);
+}
+
 .container {
     max-width: 1000px;
     margin: 35px auto;
@@ -133,7 +149,7 @@ nav a.active {
     margin-bottom: 30px;
 }
 
-/* Trang Món ngon */
+
 .food-grid {
     display: flex;
     flex-wrap: wrap;
@@ -172,7 +188,7 @@ nav a.active {
     color: #111111;
 }
 
-/* Trang Review chi tiết & Trang Đánh giá */
+
 .card-list {
     display: flex;
     flex-direction: column;
@@ -217,4 +233,97 @@ nav a.active {
     font-size: 14px;
     color: #444444;
     margin-top: 8px;
+}
+
+body.rate-page {
+    background-color: #f2f9fa;
+}
+
+.rate-title {
+    font-size: 32px;
+    color: #0e5a6d;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.rate-subtitle {
+    font-size: 15px;
+    color: #5f7278;
+    margin-bottom: 24px;
+}
+
+.rate-card {
+    background-color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0e5a6d;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #111111;
+    background-color: #ffffff;
+    border: 1px solid #d5dfe3;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #0098CA;
+    box-shadow: 0 0 0 3px rgba(0, 152, 202, 0.12);
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #f26d43;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-submit:hover {
+    background-color: #e25b31;
+    transform: translateY(-1px);
+}
+
+.form-feedback {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background-color: #e6f7fa;
+    color: #0e5a6d;
+    border: 1px solid #64C2D5;
+    font-size: 15px;
+    display: none;
 }

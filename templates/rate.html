@@ -6,7 +6,7 @@
     <title>Đánh giá - Ẩm Thực Nha Trang</title>
     <link rel="stylesheet" href="../static/style.css">
 </head>
-<body>
+<body class="rate-page">
     <header>
         <div class="logo">Ẩm Thực Nha Trang</div>
         <nav>
@@ -20,45 +20,47 @@
     </header>
 
     <main class="container">
-        <h1 class="page-title">Đánh Giá Của Thực Khách</h1>
-        <p class="page-subtitle">Tổng hợp nhận xét và số sao về các món ăn Nha Trang</p>
+        <h1 class="rate-title">Để lại đánh giá của bạn</h1>
+        <p class="rate-subtitle">Chia sẻ món bạn thích nhất để mọi người có thêm gợi ý khi đến Nha Trang.</p>
 
-        <div class="card-list">
-            <div class="review-card">
-                <div class="review-header">
-                    <h2>Minh Anh</h2>
-                    <span class="stars">★★★★★ (5/5)</span>
+        <div class="rate-card">
+            <form id="rate-form">
+                <div class="form-group">
+                    <label for="reviewer-name">Tên của bạn</label>
+                    <input type="text" id="reviewer-name" name="name" placeholder="Ví dụ: Minh Anh" required>
                 </div>
-                <p>Mình thích nhất là bún cá sứa và bánh căn. Hải sản rất tươi, nước dùng thanh nhẹ và giá cả cũng hợp lý.</p>
-                <div class="rating-meta">Món yêu thích: Bún cá sứa Nha Trang</div>
-            </div>
 
-            <div class="review-card">
-                <div class="review-header">
-                    <h2>Hoàng Nam</h2>
-                    <span class="stars">★★★★★ (5/5)</span>
+                <div class="form-group">
+                    <label for="dish-select">Món ăn đã thử</label>
+                    <select id="dish-select" name="dish" required>
+                        <option value="">-- Chọn món --</option>
+                        <option value="Bánh căn Nha Trang">Bánh căn Nha Trang</option>
+                        <option value="Bún cá sứa Nha Trang">Bún cá sứa Nha Trang</option>
+                        <option value="Cơm gà Nha Trang">Cơm gà Nha Trang</option>
+                        <option value="Nem nướng cuốn bánh tráng">Nem nướng cuốn bánh tráng</option>
+                        <option value="Bánh xèo Nha Trang">Bánh xèo Nha Trang</option>
+                        <option value="Gỏi bò khô Nha Trang">Gỏi bò khô Nha Trang</option>
+                    </select>
                 </div>
-                <p>Nem nướng cuốn bánh tráng ăn rất vừa miệng, phần nước chấm đặc biệt ngon, rau sống sạch và đa dạng.</p>
-                <div class="rating-meta">Món yêu thích: Nem nướng cuốn bánh tráng</div>
-            </div>
 
-            <div class="review-card">
-                <div class="review-header">
-                    <h2>Thu Thảo</h2>
-                    <span class="stars">★★★★☆ (4/5)</span>
+                <div class="form-group">
+                    <label for="rating-select">Mức độ yêu thích</label>
+                    <select id="rating-select" name="rating">
+                        <option value="5" selected>5 – Rất thích</option>
+                        <option value="4">4 – Thích</option>
+                        <option value="3">3 – Bình thường</option>
+                        <option value="2">2 – Tạm được</option>
+                        <option value="1">1 – Chưa ưng ý</option>
+                    </select>
                 </div>
-                <p>Cơm gà hạt tơi, thơm mùi nghệ và gà xé rất chắc thịt. Trang web trình bày rõ ràng, dễ xem thành phần món ăn.</p>
-                <div class="rating-meta">Món yêu thích: Cơm gà Nha Trang</div>
-            </div>
 
-            <div class="review-card">
-                <div class="review-header">
-                    <h2>Quốc Bảo</h2>
-                    <span class="stars">★★★★★ (5/5)</span>
+                <div class="form-group">
+                    <label for="review-comment">Cảm nhận của bạn</label>
+                    <textarea id="review-comment" name="comment" placeholder="Hương vị, giá cả, điểm bạn ấn tượng..." required></textarea>
                 </div>
-                <p>Bánh căn nóng giòn, ăn cùng xoài chua và mắm nêm rất đậm đà. Đây là món nhất định phải thử khi đến Nha Trang.</p>
-                <div class="rating-meta">Món yêu thích: Bánh căn Nha Trang</div>
-            </div>
+
+                <button type="submit" class="btn-submit">Gửi đánh giá</button>
+            </form>
         </div>
     </main>
 </body>
