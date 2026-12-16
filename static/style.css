@@ -11,6 +11,17 @@ body {
     line-height: 1.6;
 }
 
+body.subpage {
+    min-height: 100vh;
+    background-color: #eef8fb;
+    background-image: linear-gradient(rgba(235, 248, 252, 0.86), rgba(224, 244, 250, 0.90)), url('../images/bg.jpg');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    padding-bottom: 40px;
+}
+
 /* Header & Navigation */
 header {
     background-color: #0098CA;
@@ -233,10 +244,6 @@ nav a.active {
     font-size: 14px;
     color: #444444;
     margin-top: 8px;
-}
-
-body.rate-page {
-    background-color: #f2f9fa;
 }
 
 .rate-title {
